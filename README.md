@@ -1,2 +1,2 @@
 # unitalk-backend
-University forum based webapp called unitalk
+THe backend of university forum based webapp called unitalk
